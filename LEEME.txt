@@ -1,0 +1,32 @@
+DONOSO X - PROTOTIPO PWA 1.1
+
+NOVEDADES
+- Adjuntar comprobante de compra (imagen o PDF).
+- Adjuntar varias fotografías del lote adquirido.
+- Adjuntar comprobante de pago de ventas.
+- Vista previa de imágenes antes de guardar.
+- Detalle de piezas y condición 1 a 5 se registra como texto/datos, sin exigir fotografía individual por pieza.
+- Los archivos adjuntos se guardan en IndexedDB y se incluyen al exportar el respaldo JSON.
+
+PRUEBA
+1. Extrae el ZIP.
+2. Abre index.html en Chrome para probar.
+3. En Compras, adjunta un comprobante y varias fotos del lote.
+4. Agrega las piezas, cantidades, costos y condición (sin fotos por pieza).
+5. Guarda y prueba Exportar respaldo JSON desde Inicio.
+
+IMPORTANTE
+- Los datos se guardan en el navegador del dispositivo. No borres sus datos sin exportar respaldo.
+- La exportación JSON incluye datos y adjuntos codificados, por lo que puede ser grande.
+- Google Drive NO está conectado. La cuenta destino prevista es Donoso.bbx@gmail.com; conectar requiere OAuth y autorización expresa.
+- No se envían datos a ningún servidor.
+- No emite documentos del SII ni certifica costos tributarios.
+
+
+IDENTIDAD E ICONO DONOSOX
+- Nombre de la aplicación y del acceso directo: DonosoX.
+- Se incorporan iconos PNG de 192x192 y 512x512 para Android y escritorio.
+- Para instalar como aplicación, publica la carpeta completa en un alojamiento HTTPS.
+- En Android (Chrome): abre la dirección publicada, menú ⋮ y selecciona "Instalar aplicación" o "Agregar a pantalla principal".
+- En computador (Chrome/Edge): abre la dirección publicada y usa el icono Instalar de la barra de direcciones o el menú del navegador.
+- No basta con abrir index.html como archivo local para instalar una PWA completa.
